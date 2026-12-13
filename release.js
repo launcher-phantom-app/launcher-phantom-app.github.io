@@ -1,0 +1,1 @@
+window.PHANTOM_RELEASE = {"sha256":"1d2136acdbd928734c1302f30e680b2d8df7580c05fc3328dfea7129a4cd2e01","ready":true,"file":"https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.2/Phantom-Setup-1.3.2.exe","size":"33.80 MiB","version":"1.3.2"};

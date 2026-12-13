@@ -1,0 +1,22 @@
+
+.phantom-motion{position:relative;display:grid;place-items:center;isolation:isolate;width:min(100%,520px);aspect-ratio:1;overflow:visible}
+.phantom-motion .phantom-emblem{display:block;position:relative;width:85%;aspect-ratio:1;z-index:1}
+.phantom-motion .crystal-layer{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;mix-blend-mode:normal;pointer-events:none}
+.phantom-motion .part-upper,.phantom-motion .part-left,.phantom-motion .part-right,.motion-caption,.motion-ring,.motion-halo{will-change:transform,opacity;animation-duration:12s;animation-timing-function:cubic-bezier(.45,0,.55,1);animation-iteration-count:infinite;animation-fill-mode:both}
+.part-upper{animation-name:phantom-upper}
+.part-left{animation-name:phantom-left}
+.part-right{animation-name:phantom-right}
+.motion-caption{position:absolute;bottom:6%;z-index:2;font-weight:600;font-size:clamp(10px,1vw,15px);letter-spacing:.3em;white-space:nowrap;animation-name:phantom-caption}
+.motion-caption span{color:#777}
+.motion-ring,.motion-halo{position:absolute;border-radius:50%;pointer-events:none}
+.motion-ring{width:93%;aspect-ratio:1;border:1px solid #252525;animation-name:phantom-ring}
+.ring-inner{width:72%;border:1px dashed #242424;animation-name:phantom-inner-ring}
+.motion-halo{width:100%;aspect-ratio:1;background:radial-gradient(circle,#1d1d1d 0%,#0a0a0a 43%,transparent 71%);z-index:-1;animation-name:phantom-halo}
+@keyframes phantom-upper{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-4%,0)}}
+@keyframes phantom-left{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(-4.5%,0,0)}}
+@keyframes phantom-right{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(4.5%,0,0)}}
+@keyframes phantom-caption{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,9px,0)}}
+@keyframes phantom-ring{0%,100%{transform:scale3d(1,1,1);opacity:.55}50%{transform:scale3d(1.05,1.05,1);opacity:.92}}
+@keyframes phantom-inner-ring{0%,100%{transform:scale3d(1,1,1);opacity:.45}50%{transform:scale3d(1.035,1.035,1);opacity:.72}}
+@keyframes phantom-halo{0%,100%{transform:scale3d(.97,.97,1);opacity:.75}50%{transform:scale3d(1.025,1.025,1);opacity:1}}
+@media(prefers-reduced-motion:reduce){.phantom-motion *{animation:none!important;will-change:auto!important}}

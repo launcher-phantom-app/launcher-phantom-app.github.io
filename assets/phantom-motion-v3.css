@@ -1,0 +1,6 @@
+
+.phantom-live-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;z-index:3;visibility:hidden}
+.phantom-live-ready .phantom-live-canvas{visibility:visible}
+.phantom-live-ready>:not(.phantom-live-canvas):not(.phantom-motion-debug){visibility:hidden;animation:none!important;will-change:auto!important}
+.phantom-live-ready .crystal-layer{animation:none!important;will-change:auto!important}
+.phantom-motion-debug{position:absolute;bottom:-24px;z-index:4;font:12px/1.2 monospace;color:#ddd;white-space:nowrap;pointer-events:none}

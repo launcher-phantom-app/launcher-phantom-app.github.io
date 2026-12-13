@@ -1,0 +1,1 @@
+for(const el of document.querySelectorAll('.phantom-emblem')){const imgs=[...el.querySelectorAll('.crystal-texture')];Promise.all(imgs.map(i=>i.decode())).then(()=>{if(imgs.every(i=>i.naturalWidth>0&&i.naturalHeight>0))el.classList.add('texture-ready')}).catch(()=>{})}

@@ -1,0 +1,21 @@
+
+.phantom-motion{position:relative;display:grid;place-items:center;isolation:isolate;width:min(100%,520px);aspect-ratio:1;overflow:visible}
+.phantom-motion .phantom-emblem{display:block;position:relative;grid-area:1/1;width:85%;height:auto;aspect-ratio:1;overflow:visible;z-index:2;visibility:visible;opacity:1}
+.phantom-motion .phantom-emblem g{transform-box:view-box;transform-origin:center;animation-duration:12s;animation-timing-function:cubic-bezier(.45,0,.55,1);animation-iteration-count:infinite}
+.phantom-motion .part-upper{animation-name:phantom-upper}
+.phantom-motion .part-left{animation-name:phantom-left}
+.phantom-motion .part-right{animation-name:phantom-right}
+.motion-caption{position:absolute;bottom:6%;z-index:3;font-weight:600;font-size:clamp(10px,1vw,15px);letter-spacing:.3em;white-space:nowrap;animation:phantom-caption 12s ease-in-out infinite}
+.motion-caption span{color:#777}
+.motion-ring,.motion-halo{position:absolute;border-radius:50%;pointer-events:none;top:50%;left:50%;translate:-50% -50%}
+.motion-ring{width:93%;aspect-ratio:1;border:1px solid #252525;animation:phantom-ring 12s ease-in-out infinite;z-index:1}
+.ring-inner{width:72%;border:1px dashed #242424;animation-name:phantom-inner-ring}
+.motion-halo{width:100%;aspect-ratio:1;background:radial-gradient(circle,#1d1d1d 0%,#0a0a0a 43%,transparent 71%);z-index:0;animation:phantom-halo 12s ease-in-out infinite}
+@keyframes phantom-upper{0%,100%{transform:translateY(0)}50%{transform:translateY(-4%)}}
+@keyframes phantom-left{0%,100%{transform:translateX(0)}50%{transform:translateX(-4.5%)}}
+@keyframes phantom-right{0%,100%{transform:translateX(0)}50%{transform:translateX(4.5%)}}
+@keyframes phantom-caption{0%,100%{transform:translateY(0)}50%{transform:translateY(9px)}}
+@keyframes phantom-ring{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.05);opacity:.92}}
+@keyframes phantom-inner-ring{0%,100%{transform:scale(1);opacity:.45}50%{transform:scale(1.035);opacity:.72}}
+@keyframes phantom-halo{0%,100%{transform:scale(.97);opacity:.75}50%{transform:scale(1.025);opacity:1}}
+@media(prefers-reduced-motion:reduce){.phantom-motion *{animation:none!important}}
