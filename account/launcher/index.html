@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://launcher-phantom-app.netlify.app http://127.0.0.1:*; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Вход в лаунчер — Phantom App</title>
+<link rel="icon" href="/assets/phantom-static-icon.png">
+<link rel="stylesheet" href="./launcher.css">
+<script type="module" src="./launcher.js"></script>
+</head><body>
+<header><a href="/" class="brand"><img src="/assets/phantom-static-icon.png" alt="">Phantom App</a></header>
+<main><section class="card" aria-labelledby="heading">
+<img class="logo" src="/assets/phantom-static-icon.png" alt="">
+<p class="eyebrow">PHANTOM APP · WINDOWS</p>
+<h1 id="heading">Вход в лаунчер</h1>
+<p id="description">Подтверди вход в приложение Phantom App на этом компьютере.</p>
+<p id="status" role="status" aria-live="polite">Проверяем запрос приложения…</p>
+<form id="login" hidden>
+<label for="email">Электронная почта</label><input id="email" type="email" autocomplete="username" required maxlength="254">
+<label for="password">Пароль</label><input id="password" type="password" autocomplete="current-password" required maxlength="4096">
+<button id="submit" type="submit">Войти в лаунчер</button>
+<p class="note">Создаётся отдельная сессия для приложения. Пароль остаётся в сервисе авторизации Phantom и не передаётся лаунчеру.</p>
+</form>
+<a class="secondary" href="/account/?mode=sign-in">Открыть обычный вход на сайте</a>
+</section></main>
+</body></html>
